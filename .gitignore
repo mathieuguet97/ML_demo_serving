@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+model/
+
+# Poetry
+dist/
+
+# Modèles (souvent trop lourds pour Git)
+*.h5
+*.pkl
+*.saved_model/
